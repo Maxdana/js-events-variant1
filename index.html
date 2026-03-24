@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список контактів</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Список контактів</h1>
+
+    <h2>Додати або оновити контакт</h2>
+
+    <form id="form">
+        <div class="field">
+            <label for="name">Ім'я</label>
+            <div class="input-wrapper">
+                <input type="text" id="name" placeholder="Введіть ім'я">
+                <span class="status-icon" id="nameIcon"></span>
+            </div>
+            <small class="error-text" id="nameError"></small>
+        </div>
+
+        <div class="field">
+            <label for="email">Email</label>
+            <div class="input-wrapper">
+                <input type="email" id="email" placeholder="Введіть email">
+                <span class="status-icon" id="emailIcon"></span>
+            </div>
+            <small class="error-text" id="emailError"></small>
+        </div>
+
+        <div class="field">
+            <label for="phone">Телефон</label>
+            <div class="input-wrapper">
+                <input type="text" id="phone" placeholder="+380XXXXXXXXX">
+                <span class="status-icon" id="phoneIcon"></span>
+            </div>
+            <small class="error-text" id="phoneError"></small>
+        </div>
+
+        <div class="field">
+            <label for="message">Повідомлення</label>
+            <div class="input-wrapper">
+                <textarea id="message" placeholder="Введіть повідомлення"></textarea>
+                <span class="status-icon textarea-icon" id="messageIcon"></span>
+            </div>
+            <div class="message-info">
+                <small class="error-text" id="messageError"></small>
+                <small id="charCounter">0 / 500</small>
+            </div>
+        </div>
+
+        <div class="progress-box">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p id="progress">Прогрес: 0%</p>
+        </div>
+
+        <button type="submit" id="submitBtn" disabled>Відправити</button>
+    </form>
+
+    <hr>
+
+    <h2>Пошук контактів</h2>
+    <input type="text" id="search" placeholder="Введіть ім'я">
+
+    <ul id="list"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
